@@ -1,0 +1,14 @@
+[package]
+name = "binaryver"
+description = "Savefile binary version mapping for Geometry Dash"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+publish = false
+
+[dependencies]
+version = { path = "../version" }
+serde = { workspace = true }
+thiserror = { workspace = true }
