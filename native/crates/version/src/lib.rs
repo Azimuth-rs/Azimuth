@@ -7,8 +7,12 @@
 
 pub mod error;
 pub mod game_version;
+pub mod parse;
+pub mod range;
+pub mod serde;
 pub mod types;
 
-pub use error::VersionError;
-pub use game_version::GameVersion;
+pub use error::{Result, VersionError};
+pub use game_version::{GameFamily, GameVersion};
+pub use range::VersionRange;
 pub use types::{BinaryVersion, Channel, ReleaseDate, VersionParseError};
