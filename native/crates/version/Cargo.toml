@@ -1,0 +1,13 @@
+[package]
+name = "version"
+description = "Geometry Dash versioning — 1.0 through 2.2091 and the spinoffs"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+publish = false
+
+[dependencies]
+serde = { workspace = true }
+thiserror = { workspace = true }
